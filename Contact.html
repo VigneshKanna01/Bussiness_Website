@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — VK Computers</title>
+  <link rel="icon" href="Content/img/470cf33a-2587-4288-8bea-8a4541ee36ed.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img id="logo" src="Content/img/470cf33a-2587-4288-8bea-8a4541ee36ed.png" alt="VK Computers">
+        <div class="brand-text"><h1>VK Computers</h1><small>Your Trusted Technology Partner</small></div>
+      </a>
+      <nav class="nav" id="mainNav4">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="Contact.html" class="active cta">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger5" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="contact-wrap">
+      <h2>Get in touch</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>Full name
+            <input id="name" name="name" required placeholder="Your name">
+          </label>
+          <label>Email
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </label>
+          <label>Phone
+            <input id="phone" name="phone" type="tel" placeholder="+91 9XXXXXXXXX">
+          </label>
+          <label>Message
+            <textarea id="message" name="message" rows="5" required placeholder="How can we help?"></textarea>
+          </label>
+          <button class="btn" type="submit">Send Message</button>
+          <p id="formMsg" class="form-msg" role="status"></p>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Contact information</h3>
+          <p><strong>Email:</strong> example@gmail.com</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Address:</strong> 123 Example Street, Madurai</p>
+
+          <h4>Location</h4>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7860.687785879176!2d78.12832764068321!3d9.905289460781134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c57333a11a01%3A0x7a55e1937e232823!2sTamil%20Nadu%20Housing%20Board%20Colony%2C%20Anuppanadi%2C%20Madurai%2C%20Tamil%20Nadu%20625009!5e0!3m2!1sen!2sin!4v1760413526341!5m2!1sen!2sin" loading="lazy"></iframe>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>VK Computers</h4><p>Madurai</p></div>
+      <div><h4>Quick links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li></ul></div>
+      <div><h4>Contact</h4><p>example@gmail.com</p></div>
+    </div>
+    <div class="footer-bottom"><small>© <span id="year5"></span> VK Computers</small></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
